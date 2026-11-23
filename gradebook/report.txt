@@ -1,0 +1,9 @@
+Ada: A (91)
+Tolu: C (78)
+Chi: B (85)
+Emeka: D (64)
+Skipping Bisi: score abc is not a number
+Mean: 79.5
+Median: 81.5
+Highest: Ada with score 91
+Lowest: Emeka with score 64
